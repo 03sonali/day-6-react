@@ -1,0 +1,73 @@
+/* Main container */
+.container {
+    width: 100%;
+    height: 100vh;
+    background: linear-gradient(135deg, #7eb2ce, #4b6cb7);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Calculator box */
+.calculater {
+    background: #1e1e1e;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+}
+
+/* Display screen */
+.display input {
+    width: 100%;
+    background: #000;
+    border: none;
+    color: #fff;
+    font-size: 2rem;
+    text-align: right;
+    padding: 10px;
+    border-radius: 10px;
+    margin-bottom: 15px;
+    outline: none;
+}
+
+/* All input buttons */
+input[type="button"] {
+    width: 60px;
+    height: 60px;
+    margin: 8px;
+    border: none;
+    border-radius: 50%;
+    background: #2e2e2e;
+    color: white;
+    font-size: 1.2rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.2s ease-in-out;
+}
+
+/* Hover effect */
+input[type="button"]:hover {
+    background: #4b6cb7;
+    transform: scale(1.05);
+}
+
+/* Operator buttons */
+input[value="/"],
+input[value="*"],
+input[value="-"],
+input[value="+"],
+input[value="AC"],
+input[value="DE"] {
+    background: #ff8c00;
+}
+
+/* Equal button */
+.eval {
+    background: #28a745 !important;
+    width: 135px; /* to make it wider */
+    border-radius: 30px;
+}
+
+.eval:hover {
+    background: #218838 !important;
+}

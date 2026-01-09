@@ -1,0 +1,152 @@
+.title1 h1{
+  color: #2d2f3b;
+  font-size: 50px;
+}
+
+
+/* ---------- Layout Container Classes ---------- */
+.w-100 {
+  width: 100%;
+}
+
+.w-1140 {
+  max-width: 1140px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr); /* 2 cards per row */
+  gap: 20px;
+  padding: 20px;
+}
+
+/* ---------- Card Container ---------- */
+.w-50 {
+  display: flex;
+  background-color: #2d2f3b;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.4);
+  overflow: hidden;
+  transition: transform 0.3s ease;
+  height: 250px;
+}
+
+.w-50:hover {
+  transform: translateY(-5px);
+}
+
+/* ---------- Image Section ---------- */
+.w-35 {
+  width: 40%;
+  height: 100%;
+}
+
+.w-35 img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* ---------- Content Section ---------- */
+.w-65 {
+  width: 60%;
+  padding: 20px;
+  color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+/* ---------- Card Title (Character Name) ---------- */
+.title h2 {
+  font-size: 1.4rem;
+  font-weight: bold;
+  color: #ffffff;
+  margin: 0 0 10px 0;
+}
+
+/* ---------- Status Row ---------- */
+.status__icon {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 1rem;
+  font-weight: 500;
+  color: #ffffff;
+}
+
+.icon-green,
+.icon-red {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  display: inline-block;
+}
+
+.icon-green {
+  background-color: #4caf50;
+}
+
+.icon-red {
+  background-color: #f44336;
+}
+
+/* ---------- Text + Location ---------- */
+.text-gray {
+  color: #c0c0c0;
+  font-size: 0.95rem;
+}
+
+.section,
+.section1,
+.section3,
+.section4 {
+  margin-top: 10px;
+}
+
+a.section3,
+a.section4 {
+  color: #ffffff;
+  font-weight: 500;
+  text-decoration: none;
+  display: block;
+  margin-top: 4px;
+}
+
+a.section3:hover,
+a.section4:hover {
+  text-decoration: underline;
+}
+
+/* ---------- Page Title ---------- */
+.title1 {
+  text-align: center;
+  margin: 40px 0 20px;
+  font-size: 2rem;
+  font-weight: bold;
+  color: #ffffff;
+}
+
+/* ---------- Responsive Design ---------- */
+@media (max-width: 768px) {
+  .w-1140 {
+    grid-template-columns: 1fr;
+  }
+
+  .w-50 {
+    flex-direction: column;
+    height: auto;
+  }
+
+  .w-35,
+  .w-65 {
+    width: 100%;
+  }
+
+  .w-35 img {
+    height: 220px;
+    border-radius: 12px 12px 0 0;
+  }
+
+  .w-65 {
+    padding: 16px;
+  }
+}
